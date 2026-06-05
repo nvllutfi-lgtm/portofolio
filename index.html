@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Naufal Luthfi Gunawan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1517846693594-1567da72af75?auto=format&fit=crop&w=1500&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero h3{
+    font-weight:300;
+    letter-spacing:2px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#ff6b00;
+    color:white;
+    padding:12px 28px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:70px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h2{
+    color:#0f172a;
+    font-size:38px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.info-box{
+    background:#f8fafc;
+    padding:25px;
+    border-radius:15px;
+    border-left:5px solid #ff6b00;
+}
+
+.timeline{
+    border-left:4px solid #2563eb;
+    padding-left:25px;
+}
+
+.item{
+    margin-bottom:30px;
+}
+
+.item h3{
+    color:#2563eb;
+}
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill span{
+    font-weight:600;
+}
+
+.bar{
+    background:#ddd;
+    height:10px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:8px;
+}
+
+.fill{
+    height:100%;
+    background:#ff6b00;
+}
+
+.achievement{
+    background:linear-gradient(135deg,#ff6b00,#ff9900);
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Naufal Luthfi Gunawan</h1>
+        <h3>Atlet Motocross • Mekanik Motor Balap • Racing Enthusiast</h3>
+        <a href="#profil" class="btn">Lihat Portofolio</a>
+    </div>
+</header>
+
+<section id="profil" class="container">
+    <div class="title">
+        <h2>Profil Saya</h2>
+    </div>
+
+    <div class="card">
+        <p>
+            Saya adalah <strong>Naufal Luthfi Gunawan</strong> dari
+            <strong>DKI Jakarta</strong>. Saya memiliki pengalaman sebagai atlet
+            motocross sekaligus mekanik motor balap yang berfokus pada
+            pengembangan mesin untuk balap drag dan motocross. Dengan semangat
+            kompetitif, disiplin tinggi, serta pengalaman di berbagai kejuaraan
+            nasional, saya terus berupaya memberikan performa terbaik di dunia otomotif dan olahraga.
+        </p>
+    </div>
+</section>
+
+<section class="container">
+    <div class="title">
+        <h2>Informasi Pribadi</h2>
+    </div>
+
+    <div class="grid">
+        <div class="info-box">
+            <h3>Nama Lengkap</h3>
+            <p>Naufal Luthfi Gunawan</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Alamat</h3>
+            <p>DKI Jakarta, Indonesia</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Profesi</h3>
+            <p>Atlet Motocross & Mekanik Motor Balap</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="title">
+        <h2>Pendidikan</h2>
+    </div>
+
+    <div class="card">
+        <div class="timeline">
+
+            <div class="item">
+                <h3>SMP Negeri 259 Jakarta</h3>
+                <p>Alumni SMPN 259 Jakarta</p>
+                <p>• Siswa Berprestasi</p>
+                <p>• Juara Pramuka</p>
+                <p>• Mewakili DKI Jakarta pada Jambore Dunia</p>
+            </div>
+
+            <div class="item">
+                <h3>SMA Prestasi Prima Jakarta</h3>
+                <p>Alumni SMA Prestasi Prima Jakarta</p>
+                <p>Aktif dalam kegiatan akademik dan pengembangan prestasi olahraga.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="title">
+        <h2>Keahlian</h2>
+    </div>
+
+    <div class="card">
+
+        <div class="skill">
+            <span>Tuning Mesin Motor Drag Race</span>
+            <div class="bar">
+                <div class="fill" style="width:95%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Setup Mesin Motocross</span>
+            <div class="bar">
+                <div class="fill" style="width:93%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Engine Building & Performance Upgrade</span>
+            <div class="bar">
+                <div class="fill" style="width:90%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Suspension Setup Motocross</span>
+            <div class="bar">
+                <div class="fill" style="width:88%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Race Strategy & Teamwork</span>
+            <div class="bar">
+                <div class="fill" style="width:92%;"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+    <div class="title">
+        <h2>Prestasi</h2>
+    </div>
+
+    <div class="achievement">
+        <h3>🏆 Juara Pekan Olahraga Nasional (PON)</h3>
+        <p>Meraih prestasi pada cabang olahraga motocross dan membawa nama daerah dengan bangga.</p>
+    </div>
+
+    <div class="achievement">
+        <h3>🏆 Juara Cleosa Series</h3>
+        <p>Menunjukkan performa kompetitif dan konsistensi dalam ajang balap bergengsi.</p>
+    </div>
+
+    <div class="achievement">
+        <h3>🏆 Juara Kejuaraan Nasional (Kejurnas)</h3>
+        <p>Berhasil meraih gelar juara dalam kompetisi tingkat nasional.</p>
+    </div>
+
+    <div class="achievement">
+        <h3>🏕️ Juara Pramuka & Delegasi Jambore Dunia</h3>
+        <p>Mewakili DKI Jakarta dalam kegiatan Jambore Dunia sebagai bentuk prestasi kepemimpinan dan kedisiplinan.</p>
+    </div>
+
+    <div class="achievement">
+        <h3>🎓 Siswa Berprestasi SMPN 259 Jakarta</h3>
+        <p>Mendapatkan penghargaan atas pencapaian akademik dan non-akademik selama masa pendidikan SMP.</p>
+    </div>
+
+</section>
+
+<section class="container">
+    <div class="title">
+        <h2>Visi Profesional</h2>
+    </div>
+
+    <div class="card">
+        <p>
+            Menjadi atlet dan mekanik profesional yang mampu berkontribusi
+            terhadap perkembangan dunia balap Indonesia, khususnya pada
+            motocross dan drag race, serta menjadi inspirasi bagi generasi muda
+            untuk terus berprestasi melalui kerja keras, disiplin, dan inovasi.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <h3>Naufal Luthfi Gunawan</h3>
+    <p>Atlet Motocross | Mekanik Motor Balap | DKI Jakarta</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
